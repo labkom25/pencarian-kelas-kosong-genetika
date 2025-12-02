@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/item1"
+        android:title="@string/menu_home"
+        android:icon="@drawable/ic_home"/>
+
+    <item
+        android:id="@+id/item2"
+        android:title="@string/menu_petunjuk"
+        android:icon="@drawable/ic_petunjuk"/>
+    <item
+        android:id="@+id/item3"
+        android:title="@string/menu_tentang"
+        android:icon="@drawable/ic_tentang"/>
+
+    <item
+        android:id="@+id/item4"
+        android:title="@string/menu_profil"
+        android:icon="@drawable/ic_profil"/>
+</menu>
